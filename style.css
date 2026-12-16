@@ -1,6 +1,7 @@
+
 /* =========================
-    AMERICH'S ARCHIVE
-    Main stylesheet
+   AMERICH'S ARCHIVE
+   Main stylesheet
 ============================ */
 
 /* 01: Color palette */
@@ -30,10 +31,12 @@ body {
     background-color: var(--ivory);
     color: var(--espresso);
     font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
     line-height: 1.8;
 }
 
 /* 03: Navigation */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -43,8 +46,8 @@ body {
 }
 
 .logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 19px;
+    font-family: 'Roxborough CF', 'Playfair Display', serif;
+    font-size: 21px;
     letter-spacing: 1.5px;
     color: var(--espresso);
     text-decoration: none;
@@ -58,7 +61,7 @@ body {
 .nav-links a {
     text-decoration: none;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
     transition: color 0.3s ease;
 }
 
@@ -79,29 +82,33 @@ body {
 }
 
 .eyebrow {
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 2px;
     color: var(--olive);
     font-weight: 600;
     margin-bottom: 22px;
 }
 
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(40px, 6vw, 68px);
+.hero h1,
+.page-hero h1 {
+    font-family: 'Roxborough CF', 'Playfair Display', Georgia, serif;
+    font-size: clamp(42px, 6vw, 68px);
     font-weight: 400;
     line-height: 1.2;
-    max-width: 850px;
+    max-width: 900px;
 }
 
 .hero h1 em {
+    display: block;
     color: var(--burgundy);
+    font-style: italic;
+    font-family: inherit;
 }
 
 .hero-description {
-    max-width: 570px;
+    max-width: 600px;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 17px;
     margin: 28px 0;
 }
 
@@ -110,7 +117,7 @@ body {
     color: var(--ivory);
     background-color: var(--espresso);
     padding: 13px 25px;
-    font-size: 13px;
+    font-size: 14px;
     transition: background-color 0.3s ease;
 }
 
@@ -118,18 +125,18 @@ body {
     background-color: var(--burgundy);
 }
 
-/* 05: Content Sections */
+/* 05: Homepage Content Sections */
 
 .content-section {
-    max-width: 850px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 90px 30px;
     border-top: 1px solid var(--border);
 }
 
 .content-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
+    font-family: 'Roxborough CF', 'Playfair Display', Georgia, serif;
+    font-size: clamp(32px, 4vw, 44px);
     font-weight: 400;
     margin-bottom: 20px;
 }
@@ -145,32 +152,66 @@ body {
     color: var(--burgundy);
     text-decoration: none;
     border-bottom: 1px solid var(--burgundy);
-    font-size: 14px;
+    font-size: 15px;
 }
 
-/* 06: Footer */
+.text-link:hover {
+    color: var(--espresso);
+    border-color: var(--espresso);
+}
+
+/* 06: Individual Pages */
+
+.page-main {
+    min-height: 70vh;
+}
+
+.page-hero {
+    padding: 110px 12% 65px;
+    text-align: center;
+}
+
+.page-hero h1 {
+    margin: 0 auto;
+}
+
+.page-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 30px 110px;
+    border-top: 1px solid var(--border);
+}
+
+.page-content p {
+    color: var(--muted);
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+/* 07: Footer */
 
 footer {
     border-top: 1px solid var(--border);
     padding: 35px 8%;
     text-align: center;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 1px;
 }
 
-/* 07: Mobile Responsiveness */
+/* 08: Mobile Responsiveness */
 
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
         gap: 15px;
+        padding: 22px 6%;
     }
 
     .nav-links {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 12px 18 px;
+        gap: 12px 18px;
     }
 
     .hero {
@@ -182,7 +223,19 @@ footer {
         font-size: 42px;
     }
 
+    .hero-description {
+        font-size: 15px;
+    }
+
     .content-section {
-        padding: 65px 25px
+        padding: 65px 25px;
+    }
+
+    .page-hero {
+        padding: 80px 8% 50px;
+    }
+
+    .page-content {
+        padding: 35px 25px 75px;
     }
 }
